@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BarberPro</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #111;
+    color: white;
+}
+
+/* HERO */
+.hero {
+    height: 100vh;
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.9)),
+    url('https://images.unsplash.com/photo-1517836357463-d25dfeac3438');
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 50px;
+}
+
+.btn {
+    margin-top: 20px;
+    padding: 12px 25px;
+    background: gold;
+    color: black;
+    border-radius: 30px;
+    border: none;
+    cursor: pointer;
+}
+
+/* SECTION */
+.section {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+/* CARD */
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.card {
+    background: #222;
+    padding: 20px;
+    border-radius: 15px;
+    width: 250px;
+}
+
+/* CONTACT */
+.contact {
+    background: #000;
+}
+</style>
+</head>
+
+<body>
+
+<section class="hero">
+    <div>
+        <h1>BarberPro</h1>
+        <p>Cukur rambut profesional & modern</p>
+        <button class="btn" onclick="order()">Booking Sekarang</button>
+    </div>
+</section>
+
+<section class="section">
+    <h2>Layanan Kami</h2>
+    <div class="cards">
+        <div class="card">Haircut - Rp25.000</div>
+        <div class="card">Fade Cut - Rp35.000</div>
+        <div class="card">Hair Styling - Rp20.000</div>
+    </div>
+</section>
+
+<section class="section">
+    <h2>Kenapa Pilih Kami?</h2>
+    <p>✔ Barber berpengalaman<br>✔ Tempat nyaman<br>✔ Hasil rapi & modern</p>
+</section>
+
+<section class="section contact">
+    <h2>Kontak</h2>
+    <p>WhatsApp: 08xxxxxxx</p>
+</section>
+
+<script>
+function order(){
+    window.open("https://wa.me/6281234567890", "_blank");
+}
+</script>
+
+</body>
+</html>
